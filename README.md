@@ -1,4 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=00FFFF&section=header&reversal=false&text=Joshue+Correa&textBg=false&fontColor=FFFFFF&fontSize=42&fontAlign=50&fontAlignY=32&rotate=0&stroke=FFFFFF&strokeWidth=0&desc=%E2%80%A2+Informatics+Engineer+%E2%80%A2+&descSize=19&descAlign=50&descAlignY=51"/>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=800&color=00FFFF&center=true&vCenter=true&width=520&lines=Building+Software+that+feel+alive.;Microsoft+Ecosystem+Enthusiast.;Always+learning%2C+always+shipping." alt="Typing SVG" />
 </p>
