@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=800&color=00FFFF&center=true&vCenter=true&width=520&lines=Building+Software+that+feel+alive.;Microsoft+Ecosystem+Enthusiast.;Always+learning%2C+always+shipping." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3000&pause=800&color=00FFFF&center=true&vCenter=true&width=520&lines=Building+Software+that+feels+alive.;Microsoft+Ecosystem+Enthusiast.;Always+learning%2C+always+shipping." alt="Typing SVG" />
 </p>
 
 <p align="center">
